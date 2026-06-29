@@ -1,0 +1,13 @@
+streamlit
+streamlit-autorefresh
+yfinance
+pandas
+numpy
+plotly
+scipy
+xgboost
+scikit-learn
+textblob
+transformers
+torch
+pyyaml
